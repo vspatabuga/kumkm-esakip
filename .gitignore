@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+cookies*
+*.cookie
+*_cookies.txt
+*.log
+apply_log.json
