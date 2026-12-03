@@ -15,6 +15,16 @@ membaca dan menulis capaian Rencana Aksi secara programatik.
 - Operasi baca/tulis live membutuhkan akun e-SAKIP valid (`ESAKIP_USER` /
   `ESAKIP_PASS`). Struktur riset tetap bisa dipakai tanpa akun.
 
+## Dokumentasi
+
+- [`docs/PANDUAN-TEKNIS.md`](docs/PANDUAN-TEKNIS.md) — panduan teknis lengkap:
+  arsitektur, autentikasi, peran, alur kerja laporan bulanan, skema data, kontrak API.
+- [`docs/DIAGRAMS.md`](docs/DIAGRAMS.md) — 15 diagram alur (Mermaid + SVG): arsitektur,
+  auth, workflow lapbul, state approval, sequence, ERD, agregasi, hirarki satker.
+  Gambar SVG ter-render ada di [`docs/diagrams/`](docs/diagrams/).
+- [`docs/SOURCE-ANALYSIS.md`](docs/SOURCE-ANALYSIS.md) — analisis paket source PHP lama.
+- [`docs/RESEARCH.md`](docs/RESEARCH.md) — kontrak DOM & endpoint `/v2` live.
+
 ## Instal
 
 ```bash
