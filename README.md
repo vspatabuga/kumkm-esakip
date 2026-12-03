@@ -86,3 +86,7 @@ docs/RESEARCH.md
 - Tidak memakai Playwright; semua lewat HTTP form/AJAX.
 - Jangan simpan kredensial di repo. Gunakan environment variable.
 - Emoji (kode titik > U+2100) tidak selamat dan otomatis dibersihkan.
+
+## Analisis source code
+
+Lihat `docs/SOURCE-ANALYSIS.md` untuk analisis paket source PHP e-SAKIP (CodeIgniter 3, pra-/v2).
